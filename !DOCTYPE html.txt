@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мои IT-услуги</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #00ffcc;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #00ffff;
+    }
+    .service {
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #00ffcc;
+      border-radius: 10px;
+      max-width: 600px;
+      background: #1a1a1a;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚀 Мои IT-услуги</h1>
+
+  <div class="service">🤖 Разработка Telegram-ботов</div>
+  <div class="service">💰 Криптовалютные инструменты</div>
+  <div class="service">⚡ Автоматизация процессов</div>
+  <div class="service">🔗 API-интеграции</div>
+  <div class="service">🎬 Монтаж и обработка видео/фото</div>
+
+  <p>Свяжитесь со мной для сотрудничества!</p>
+</body>
+</html>
